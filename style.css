@@ -1,0 +1,261 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 204, 255);
+}
+
+.logform {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 15px 20px;
+    gap: 10px;
+    width: 300px;
+    background-color: #717171;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.logstl {
+    padding: 8px;
+}
+
+input {
+    padding: 8px;
+}
+
+.title {
+    margin-left: 10px;
+    color: #ffffff;
+    border-bottom: 2px solid white;
+    width: fit-content;
+}
+
+.user {
+    border: 1px solid white;
+    color: white;
+    margin-top: 23px;
+    font-weight: bold;
+    flex-shrink: 0;
+    padding: 5px 15px;
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.logout {
+    display: inline-block;
+    background-color: #ff0000;
+    margin-top: 5px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.logout:hover {
+    background-color: #ac0000;
+}
+
+.bar {
+    position: sticky;
+    top: 0px;
+    flex: 1 1 auto;
+    width: 100vw;
+    max-width: 100%;
+    display: flex;
+    background-color: black;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+    flex-wrap: wrap;
+}
+
+.bar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stats {
+    flex: 2 1 500px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 100px;
+    background-color: #f00000;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+.layout {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.left {
+    flex: 1 1 auto;
+    width: 25%;
+    justify-content: center;
+}
+
+.add {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin-top: 10px;
+    gap: 10px;
+    width: 300px;
+    background-color: rgb(0, 204, 255);
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.50);
+    margin-bottom: 30px;
+    padding-bottom: 50px;
+}
+
+.ad {
+    width: 200px;
+    align-self: center;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+button {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    padding: 10px 10px;
+    border-radius: 25px;
+    border: none;
+    background-color: #000000;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    width: 110px;
+    align-self: center;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(75, 74, 74);
+}
+
+.addd {
+    text-align: center;
+    background-color: rgb(1, 162, 202);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 25px;
+    margin: 100px;
+    width: 300px;
+    margin-left: 70px;
+}
+
+.middle {
+    flex: 2 1 500px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.navi {
+    margin-top: 200px;
+}
+
+.navi:hover {
+    color: #4338ca;
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+    font-size: larger;
+}
+
+table {
+    margin-top: 100px;
+    border-collapse: collapse;
+    border-spacing: 10px;
+    border-bottom: 1px solid #333;
+}
+
+td.delete a,
+td.edit a {
+    display: block;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+td.delete a {
+    background: #ff0000;
+    color: white;
+}
+
+td.delete a:hover {
+    background: #e60000;
+}
+
+td.edit a {
+    background: #4da6ff;
+    color: white;
+}
+
+td.edit a:hover {
+    background: #1a8cff;
+}
+
+.green {
+    display: block;
+    padding: 6px 10px;
+    text-align: center;
+    background: #37ff00;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.green:hover {
+    background: #28bb00;
+}
+
+.red {
+    display: block;
+    padding: 6px 10px;
+    text-align: center;
+    background: #ff0000;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.50);
+}
+
+.red:hover {
+    background: #c70000;
+}
+
+.right {
+    flex: 1 1 auto;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+}
